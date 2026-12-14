@@ -1,0 +1,57 @@
+{
+  "training_rerun": false,
+  "estimator_fit_calls": 0,
+  "protected_original_files_unchanged": 10,
+  "model_sha256": {
+    "ml_model_all.npz": "84e54aa753a562f93b30a131e44f602296f0d294b5a0e8eaf418fd73fd218141",
+    "logreg_model.npz": "31597d37ae81d3ee059e8a28b34cd98cbe552cf381c26ec8a3a361c7f0f9bd08"
+  },
+  "models_match_preserved_external_originals": true,
+  "final_models_not_ignored": true,
+  "excluded_path_checks_passed": 9,
+  "training_architecture_and_optimizer_settings_preserved": true,
+  "historical_numeric_evidence_unchanged": true,
+  "personal_absolute_paths_present": false,
+  "standalone_repository_verification_passed": true,
+  "repository_only_inference_checks": {
+    "ml_model_all.npz": {
+      "checks_passed": true,
+      "inference_cases": 30,
+      "weight_shapes": [
+        [
+          12,
+          64
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    "logreg_model.npz": {
+      "checks_passed": true,
+      "inference_cases": 30,
+      "weight_shapes": [
+        [
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  "external_Net_reverification": {
+    "ml_model_all.npz": {
+      "validation_score_comparisons": 4500,
+      "max_absolute_score_difference": 0.0
+    },
+    "logreg_model.npz": {
+      "validation_score_comparisons": 4500,
+      "max_absolute_score_difference": 0.0
+    }
+  },
+  "note": "The external evaluation loader was used only for an explicit cross-check, not by the repository training or verification pipeline. No quality or timing experiment ran."
+}

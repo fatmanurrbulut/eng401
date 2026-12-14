@@ -1,0 +1,12 @@
+{
+  "source": "repository/ENG401_Codex",
+  "destination": "../ENG401_Codex",
+  "overwrite_policy": "exclusive rename; existing destination rejected",
+  "regular_files": 12689,
+  "symlinks": 3,
+  "directories": 1349,
+  "regular_file_bytes": 554609845,
+  "inventory_sha256": "47d274b3fb5cb67bade14d113c286dcfb12bb388d5533ab6530eb57c9fbeeafc",
+  "all_contents_modes_and_symlink_targets_preserved": true,
+  "training_rerun": false
+}

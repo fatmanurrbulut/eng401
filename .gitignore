@@ -3,3 +3,40 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# Local input packages and EEE datasets
+ENG401_Codex/
+data/
+datasets/
+pool*.npz
+labels/
+labels_K*.npy
+metadata.json
+results.csv
+CODEX_PROMPT.txt
+
+# Environments, caches, and archives
+env/
+.env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+cache/
+matplotlib-cache/
+*.zip
+
+# Smoke runs and intermediate training artifacts
+smoke/
+smoke_*
+*_smoke.npz
+*_deneme.npz
+*_checkpoint.npz
+logreg_estimator_reference.npz
+original_sources/
+*.tmp
+*.log
+
+# Keep the two final delivery models explicitly eligible for tracking.
+!delivery/ml_model_all.npz
+!delivery/logreg_model.npz

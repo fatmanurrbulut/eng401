@@ -1,0 +1,85 @@
+{
+  "validation_channels": 150,
+  "K": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "snr_db": [
+    -5,
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "test_channels_used": 0,
+  "models": {
+    "MLP": {
+      "file": "delivery/ml_model_all.npz",
+      "nlayers": 3,
+      "weight_shapes": [
+        [
+          12,
+          64
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          64,
+          1
+        ]
+      ],
+      "bias_shapes": [
+        [
+          64
+        ],
+        [
+          64
+        ],
+        [
+          1
+        ]
+      ],
+      "parameters": 5057,
+      "file_bytes": 22488,
+      "loader_score_comparisons": 4500,
+      "max_absolute_score_difference": 0.0,
+      "valid_four_user_selections": 18000,
+      "checks_passed": true
+    },
+    "LogReg": {
+      "file": "delivery/logreg_model.npz",
+      "nlayers": 1,
+      "weight_shapes": [
+        [
+          12,
+          1
+        ]
+      ],
+      "bias_shapes": [
+        [
+          1
+        ]
+      ],
+      "parameters": 13,
+      "file_bytes": 1368,
+      "loader_score_comparisons": 4500,
+      "max_absolute_score_difference": 0.0,
+      "valid_four_user_selections": 18000,
+      "checks_passed": true
+    }
+  },
+  "archive": {
+    "file": "ENG401_Fatmanur_Models.zip",
+    "members": [
+      "ml_model_all.npz",
+      "logreg_model.npz"
+    ],
+    "crc_and_byte_comparison_passed": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "python": "3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "executable": "python",
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "numpy": "2.5.5",
+  "scikit_learn": "1.10.0",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 8,
+      "prefix": "libomp",
+      "filepath": ".venv/lib/python3.12/site-packages/sklearn/.dylibs/libomp.dylib",
+      "version": null
+    }
+  ]
+}
+
+$ sysctl -n machdep.cpu.brand_string hw.memsize hw.ncpu
+Apple M1
+17179869184
+8
+
+$ df -h .
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   405Gi    29Gi    94%    3.8M  304M    1%   /System/Volumes/Data
+
+$ python -m pip freeze
+cloudpickle==3.1.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+joblib==1.6.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.31.0
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scikit-learn==1.10.0
+scipy==1.18.1
+threadpoolctl==3.8.0
+tzdata==2026.6

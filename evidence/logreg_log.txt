@@ -1,0 +1,6 @@
+COMMAND: python train_logreg.py --pool pool.npz --labels_dir labels --ntrain 5000 --out delivery/logreg_model.npz
+STARTED_UTC: 2026-12-14T15:11:37.872756+00:00
+veri (4500000, 12) 2s
+egitim 1s
+kaydedildi: delivery/logreg_model.npz | parametre: 13
+RECORDED_METRICS: {"stage": "logreg", "started_utc": "2026-12-14T15:11:37.872756+00:00", "finished_utc": "2026-12-14T15:11:43.962856+00:00", "command": ["python", "train_logreg.py", "--pool", "pool.npz", "--labels_dir", "labels", "--ntrain", "5000", "--out", "delivery/logreg_model.npz"], "ntrain_channels": 5000, "n_training_rows": 4500000, "script_wall_seconds": 6.0900426669977605, "peak_rss_bytes_macos": 1357463552, "estimator_params": {"C": "deprecated", "alpha": 1.0, "class_weight": null, "dual": "deprecated", "fit_intercept": true, "intercept_scaling": "deprecated", "l1_ratio": 0.0, "max_iter": 300, "random_state": null, "solver": "auto", "tol": 0.0001, "verbose": 0, "warm_start": false}, "n_iter": [14], "classes": [0, 1]}
