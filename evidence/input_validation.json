@@ -1,0 +1,144 @@
+{
+  "checksums": {
+    "common.py": "ee68acaec52f2855b0df4cc1a17b748b8200dccc5fa03c689331d2553c24bfea",
+    "evaluate_final.py": "728c3805aa0761398fcbe351845b9d0006a4b1b2ac3b88b54f0a1778f272a92d",
+    "ext_methods.py": "4286b1299292408373d5c65f1b12f90fc3102b45f5ba7e8554f66f1be8c0f728",
+    "features.py": "5456449af8bbf3b4cb297b32b8642d2b776b022c7d41416bfac64f1109c50149",
+    "ml_selector.py": "01544fae968d2689e6317a4638c368a7658a515183b330603ddd7b0de001a560",
+    "train_all.py": "75d161763761fbca531971b835b5dede32425758809d451298258a35c0e9b648",
+    "train_logreg.py": "43318751b8c42e491142840807bcdb1f0c1476bfadce04d0e830955068dd36a6",
+    "CODEX_PROMPT.txt": "0d6ac6750e791af99bc7d396540d4731a365cecd8b21cf1baf90f6c8e7deba55",
+    "requirements.txt": "198e9daccf3bd75a1abcb087f2bc48769fda7858fa6445c3f9f9a3facbe53e42",
+    "README.md": "5242ce014489c5578d26d2ea22178c95b09ba5c5b1d9bbd70463a940be7cb1b2",
+    "metadata.json": "bd946cd81a2b9052fd618111cf93611d79060e843fde280a78c80aeef99905bf",
+    "pool.npz": "f5a6877f92e963695d9c766a1a76a0731c0a4383cd916f15c33f3cd1913bc263",
+    "labels/labels_K10.npy": "c5ee795b6cde25a7bbf600787f6c91edda9e4436115396d4ed9a39773f7c9194",
+    "labels/labels_K20.npy": "3d172e270e69bb5dc69ab03bf9349b70435d607d626cfb99146f88f500dcfb64",
+    "labels/labels_K30.npy": "057531a4c0ebd0db5f525be4d3f97880b1f422636233f29943a83aa6a38aff88",
+    "labels/labels_K40.npy": "90144320c05bed03cc5ed5f276e14ecd5429a92c200c606a84f94dbc4e057549",
+    "labels/labels_K50.npy": "c20ff0e8000b9eb3bd275ed81f4cbb2116ca1aa4a066f00ce072f835ecbb5999"
+  },
+  "splits": {
+    "train_ids": {
+      "count": 35000,
+      "sha256": "a8326498936e7110bc28dc1451d98bd0caa31a2d8410ace8fa3f0d181cdfe23c"
+    },
+    "val_ids": {
+      "count": 7500,
+      "sha256": "0ad2fa92010c638d2e4ca0717f2944098c7c3200d85896a22f85e4ae98a3ea3c"
+    },
+    "test_ids": {
+      "count": 7500,
+      "sha256": "c31a26d89b9a86e7580686661287711fb15f63c0cd6d1ea341ab056a8b376d36"
+    }
+  },
+  "labels": {
+    "10": {
+      "shape": [
+        50000,
+        6,
+        10
+      ],
+      "dtype": "uint8",
+      "binary": true,
+      "four_positives_every_selection": true
+    },
+    "20": {
+      "shape": [
+        50000,
+        6,
+        20
+      ],
+      "dtype": "uint8",
+      "binary": true,
+      "four_positives_every_selection": true
+    },
+    "30": {
+      "shape": [
+        50000,
+        6,
+        30
+      ],
+      "dtype": "uint8",
+      "binary": true,
+      "four_positives_every_selection": true
+    },
+    "40": {
+      "shape": [
+        50000,
+        6,
+        40
+      ],
+      "dtype": "uint8",
+      "binary": true,
+      "four_positives_every_selection": true
+    },
+    "50": {
+      "shape": [
+        50000,
+        6,
+        50
+      ],
+      "dtype": "uint8",
+      "binary": true,
+      "four_positives_every_selection": true
+    }
+  },
+  "code_constants": {
+    "train_all.py": {
+      "KS": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "SNRS": [
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "S": 4
+    },
+    "train_logreg.py": {
+      "KS": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "SNRS": [
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20
+      ]
+    },
+    "evaluate_final.py": {
+      "S": 4,
+      "KS": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "SNRS": [
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20
+      ]
+    }
+  },
+  "H_sha256": "c0f7b1ee59d02954c96973db5d05b1f6bc36923bc831ac74a15617a46ab3458e",
+  "test_policy": "Test arrays inspected only for input integrity; no test channel used for fitting, validation, or model selection."
+}
