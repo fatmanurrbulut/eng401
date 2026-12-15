@@ -40,3 +40,6 @@ original_sources/
 # Keep the two final delivery models explicitly eligible for tracking.
 !delivery/ml_model_all.npz
 !delivery/logreg_model.npz
+
+# Büyük ara çıktı
+results/**/results_ml.csv
